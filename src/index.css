@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  overflow-x:hidden;
+  background:#FFF8FA;
+  font-family:'Poppins',sans-serif;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+h1,h2,h3{
+  font-family:'Cormorant Garamond',serif;
+}
+
+::selection{
+  background:#D98CA6;
+  color:white;
+}
